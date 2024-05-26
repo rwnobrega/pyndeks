@@ -4,15 +4,10 @@ import argparse, argcomplete
 
 from pyndeks import Pyndeks
 
-parser = argparse.ArgumentParser(description='Index generator.')
-parser.add_argument('topdir',
-                    help='Top directory to index.')
-parser.add_argument('--ignore',
-                    default=None,
-                    help='File containing ignored files.')
-parser.add_argument('--baseurl',
-                    default='',
-                    help='Base URL for links.')
+parser = argparse.ArgumentParser(description="Index generator.")
+parser.add_argument("topdir", help="Top directory to index.")
+parser.add_argument("--ignore", default=None, help="File containing ignored files.")
+parser.add_argument("--baseurl", default="", help="Base URL for links.")
 argcomplete.autocomplete(parser)
 
 args = parser.parse_args()
