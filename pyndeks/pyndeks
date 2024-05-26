@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 
-import argparse
+import argparse, argcomplete
 
 from pyndeks import Pyndeks
 
@@ -13,6 +13,8 @@ parser.add_argument('--ignore',
 parser.add_argument('--baseurl',
                     default='',
                     help='Base URL for links.')
+argcomplete.autocomplete(parser)
+
 args = parser.parse_args()
 
 index = Pyndeks(ignore=args.ignore, baseurl=args.baseurl, topdir=args.topdir)

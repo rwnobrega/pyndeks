@@ -19,6 +19,6 @@ setup(
     packages=find_packages(),
     scripts=['pyndeks/pyndeks'],
     package_data={'pyndeks': ['template.html.jinja']},
-    install_requires=['jinja2', 'natsort'],
+    install_requires=['argcomplete', 'jinja2', 'natsort'],
     python_requires='>=3.7'
 )
