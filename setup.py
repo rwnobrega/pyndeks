@@ -6,7 +6,7 @@ _long_description = """
 
 setup(
     name="pyndeks",
-    version="0.0.0",
+    version="0.0.1",
     description="Yet another HTML directory indexer.",
     long_description=_long_description,
     url="https://github.com/rwnobrega/pyndeks/",
