@@ -86,3 +86,7 @@ Pyndeks is licensed under the [MIT license](LICENSE).
 
 - [Indexer](https://github.com/joshbrunty/Indexer)
 - [Generate Index Files](https://github.com/byjokese/Generate-Index-Files)
+
+## Changelog
+
+See [CHANGELOG.md](CHANGELOG.md).
