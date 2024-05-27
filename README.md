@@ -8,11 +8,10 @@
 
 Pyndeks will generate an `index.html` file for each subdirectory in a given top directory.
 
-<div style="background-color: #f8d7da; color: #721c24; padding: 1rem; margin: 1rem 0;">
-  <strong>Warning</strong>: Pyndeks will overwrite any existing <code>index.html</code> files!
-</div>
+> [!WARNING]  
+> Pyndeks will overwrite any existing `index.html` files!
 
-For exemple:
+For example:
 
 ```sh
 $ tree
@@ -28,13 +27,17 @@ $ tree
         └── test2.py
 
 4 directories, 6 files
+```
 
+```sh
 $ pyndeks .
 Indexing ././
 Indexing ./project/
 Indexing ./project/src/
 Indexing ./project/tests/
+```
 
+```sh
 $ tree
 .
 ├── index.html
