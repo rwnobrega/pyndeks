@@ -25,9 +25,9 @@
   <div class="p-5" style="max-width: 800px; margin: 0 auto;">
     <nav style="font-size: larger;">
       <ol class="breadcrumb">
-      {%- for d in dir.split('/') %}
-      {%- set t = '<i class="bi bi-house mx-2"></i>' if loop.first else d %}
-      {%- set href = '/'.join(dir.split('/')[:loop.index]) %}
+        {%- for d in dir.split('/') %}
+        {%- set t = '<i class="bi bi-house mx-2"></i>' if loop.first else d %}
+        {%- set href = '/'.join(dir.split('/')[:loop.index]) %}
         {% if not loop.last -%}
         <li class="breadcrumb-item">
           <a style="text-decoration: none" href="{{baseurl}}/{{ href }}/">{{ t }}</a>
